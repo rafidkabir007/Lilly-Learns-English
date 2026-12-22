@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Englisch für unterwegs</title>
+<meta name="theme-color" content="#F7F1E5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Englisch">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" aria-live="polite"></main>
+<nav id="nav" aria-label="Bereiche">
+  <button data-nav="home"><span class="nav-pic" aria-hidden="true">📚</span><span>Lernen</span></button>
+  <button data-nav="learned"><span class="nav-pic" aria-hidden="true">💬</span><span>Das kann ich</span></button>
+  <button data-nav="sheet"><span class="nav-pic" aria-hidden="true">📝</span><span>Spickzettel</span></button>
+</nav>
+<div id="show" hidden></div>
+<script src="content.js"></script>
+<script src="audio-map.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
